@@ -1,1 +1,1 @@
-[Test 1]https://github.com/baseballChatbot7/KBOBERT/wiki/Test-1
+[Test 1](https://github.com/baseballChatbot7/KBOBERT/wiki/Test-1)
